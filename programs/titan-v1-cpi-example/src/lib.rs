@@ -114,6 +114,7 @@ mod tests {
             ("createOutputTokenAccount", "true".to_string()),
             ("slippageBps", slippage_bps.to_string()),
             ("numQuotes", "1".to_string()),
+            ("providers", "Titan".to_string()),
         ];
 
         if let Some(output_account) = output_account {
